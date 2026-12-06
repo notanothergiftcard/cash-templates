@@ -1,24 +1,27 @@
 # NotAnotherGiftCard.cash Templates
 
 Free printable cash gift envelopes and wish lists from **[NotAnotherGiftCard.cash](https://notanothergiftcard.cash)**.
-*Give thoughtfully. Gift freely.*
+*Your gift, no strings attached.*
 
 Browse and download them on the website: **https://notanothergiftcard.cash/templates/**
 
 ## What's here
 
+Styles: `classic` (full-color red envelope) and `low-ink` (white with red trim, easy on your printer).
+
 ```
-givers/<occasion>/<style>.pdf    Fillable cash envelope: "I want to gift you ______"
-givers/<occasion>/<style>.webp   1200×630 preview image
+givers/<occasion>/<style>.pdf      Fillable cash envelope, US Letter: "I want to gift you ______"
+givers/<occasion>/<style>-a4.pdf   The same envelope on A4, with a taller pocket for euro, pound, and most other banknotes
+givers/<occasion>/<style>.webp     1200×630 preview image
 wishlists/<occasion>.pdf         Fillable wish list for recipients who'd rather get cash
 ```
 
 ## How to use a giver envelope
 
-1. Open the PDF and fill in **To**, **From**, and **"I want to gift you ______"**, or print it blank and write by hand.
-2. Print on **US Letter** paper at **Actual size / 100%**.
-3. Fold along the dashed lines and tape the tabs.
-4. Add US bills or a personal check. Both fit without folding.
+1. Open the PDF and fill in **To**, **From**, **"I want to gift you ______"**, and an optional amount, or print it blank and write by hand.
+2. Print on **US Letter** (or **A4**) paper at **Actual size / 100%**.
+3. Cut along the solid lines. Fold the side tabs in, fold the back panel up, and tape it to the tabs.
+4. Add the cash and fold the flap down. US bills and personal checks fit the Letter version without folding.
 
 ## License
 
