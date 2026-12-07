@@ -7,7 +7,7 @@ Browse and download them on the website: **https://notanothergiftcard.cash/templ
 
 ## What's here
 
-Styles: `classic` (full-color red envelope) and `low-ink` (white with red trim, easy on your printer).
+Styles: `colorful` (full-color red envelope) and `printer-friendly` (white with red trim, easy on your printer).
 
 ```
 givers/<occasion>/<style>.pdf      Fillable cash envelope, US Letter: "I want to gift you ______"
